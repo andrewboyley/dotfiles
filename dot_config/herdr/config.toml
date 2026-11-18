@@ -1,0 +1,19 @@
+onboarding = false
+
+[ui.toast]
+delivery = "herdr"
+
+[experimental]
+kitty_graphics = true
+
+[[keys.command]]
+key = "prefix+shift+p"
+type = "plugin_action"
+command = "pet.toggle"        # wake / tuck away
+description = "pet: toggle"
+
+[[keys.command]]
+key = "prefix+shift+o"
+type = "plugin_action"
+command = "pet.settings"      # popover: pick a pet, size, speed, mode…
+description = "pet: settings"
