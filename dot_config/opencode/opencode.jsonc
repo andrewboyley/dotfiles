@@ -1,0 +1,46 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    "context-mode@next",
+    "@dietrichgebert/ponytail"
+  ],
+"websearch": {
+    "provider": "exa"
+  },
+  "mcp": {
+    "servers": {
+    "context-mode": {
+      "type": "local",
+      "command": [
+        "/usr/bin/node",
+        "/home/andrew/.local/lib/node_modules/context-mode/server.mjs",
+        "--agent",
+        "opencode"
+      ],
+      "enabled": true
+    }
+    }
+  },
+  "provider": {
+    "omniroute": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "OmniRoute",
+      "options": {
+        "baseURL": "https://omniroute.jetson/v1",
+        "apiKey": "{file:/home/andrew/.config/opencode/.omniroute.key}"
+      },
+      "models": {
+        "claude-sonnet": {
+          "name": "claude-sonnet (combo)",
+          "limit": {
+            "context": 200000,
+            "output": 8000
+          }
+        }
+      }
+    }
+  },
+  "plugin": [
+    "/home/andrew/.hindsight/coding-agents"
+  ]
+}
