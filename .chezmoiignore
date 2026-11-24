@@ -1,6 +1,0 @@
-.dms-backups
-.config/hypr/dms/**
-!.config/
-!.config/hypr/
-!.config/hypr/dms/
-!.config/hypr/dms/*-user.*
