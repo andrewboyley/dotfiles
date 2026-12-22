@@ -1,0 +1,24 @@
+{
+	"from": "User",
+	"inherits": "Creality Ender-3 S1 Plus 0.4 nozzle",
+	"name": "Creality Ender-3 S1 Plus",
+	"print_host": "http://dietpi.lan/",
+	"printer_extruder_id": [
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"printer_settings_id": "Creality Ender-3 S1 Plus",
+	"version": "2.3.2.92",
+	"gcode_flavor": "klipper",
+	"host_type": "moonraker",
+	"exclude_object": "1",
+	"machine_start_gcode": "PRINT_START BED=[bed_temperature_initial_layer_single] EXTRUDER=[nozzle_temperature_initial_layer]",
+	"machine_end_gcode": "END_PRINT",
+	"machine_pause_gcode": "PAUSE",
+	"change_filament_gcode": "PAUSE",
+	"z_hop": [
+		"0.2"
+	]
+}
