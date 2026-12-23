@@ -87,6 +87,10 @@ After /clear or /compact: knowledge base and session stats preserved. Use `ctx p
 
 Use worktrunk (`wt`) and create worktrees under `~/Projects/.worktrees`. Override the path per invocation; do not edit `~/.config/worktrunk/config.toml`.
 
+## Browser
+
+Use `agent-browser` (run `agent-browser skills get core` first) for every interactive or quick browser session: checking a page, screenshots, poking at a UI. Use Playwright only for committed, deterministic tests.
+
 ## Durable work
 
 Never keep anything worth keeping in `/tmp` or `/tmp/opencode`; they get wiped. Commit to a branch, or write to a project-chosen durable directory. Workers commit to a branch before reporting.
