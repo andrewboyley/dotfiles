@@ -1,5 +1,6 @@
 {
 	"enable_arc_fitting": "enabled",
+	"exclude_object": "1",
 	"from": "User",
 	"inherits": "0.20mm Standard @Creality Ender3S1Plus 0.4",
 	"name": "0.20mm Standard @Creality Ender3S1Plus 0.4 - Copy",
